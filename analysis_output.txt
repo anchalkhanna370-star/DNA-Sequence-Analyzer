@@ -1,0 +1,13 @@
+DNA FASTA SEQUENCE ANALYSIS
+Input file: hbb_reference.fasta
+Number of sequences: 1
+----------------------------------------------------------------
+
+Sequence 1: NM_000518.4 Homo sapiens hemoglobin beta (HBB), mRNA | public RefSeq sequence
+Sequence length: 626 bases
+GC content: 51.44%
+Nucleotide counts: A=137, T=167, G=165, C=157, N=0
+GC bases: 322
+Canonical bases used for GC calculation: 626
+Other IUPAC ambiguous bases: None
+A/T/G/C composition: A=21.88%, T=26.68%, G=26.36%, C=25.08%
